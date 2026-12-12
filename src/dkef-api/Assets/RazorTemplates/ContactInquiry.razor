@@ -14,7 +14,7 @@
 
   <body>
     <div class="email-outer">
-      <div class="email-card">
+      <div class="email-content">
 
         <!-- Header -->
         <div class="email-header">
@@ -34,34 +34,25 @@
           </p>
 
           <!-- Sender details -->
-          <div class="info-grid">
+          <div class="info-list">
 
             <div class="info-row">
-              <div class="info-icon">👤</div>
-              <div class="info-content">
-                <p class="info-label">Navn</p>
-                <p class="info-value">@SenderName</p>
-              </div>
+              <p class="info-label">Navn</p>
+              <p class="info-value">@SenderName</p>
             </div>
 
             <div class="info-row">
-              <div class="info-icon">✉️</div>
-              <div class="info-content">
-                <p class="info-label">E-mailadresse</p>
-                <p class="info-value">
-                  <a href="mailto:@SenderEmail">
-                    @SenderEmail
-                  </a>
-                </p>
-              </div>
+              <p class="info-label">E-mailadresse</p>
+              <p class="info-value">
+                <a href="mailto:@SenderEmail">
+                  @SenderEmail
+                </a>
+              </p>
             </div>
 
             <div class="info-row">
-              <div class="info-icon">📞</div>
-              <div class="info-content">
-                <p class="info-label">Telefonnummer</p>
-                <p class="info-value">@SenderPhone</p>
-              </div>
+              <p class="info-label">Telefonnummer</p>
+              <p class="info-value">@SenderPhone</p>
             </div>
 
           </div>
@@ -69,20 +60,18 @@
           <!-- Message -->
           <div class="message-section">
             <p class="message-section-label">Besked</p>
-            <div class="message-box">@Message</div>
+            <div class="message-text">@Message</div>
           </div>
 
           <!-- Reply CTA -->
-          <div class="cta-section">
-            <a class="cta-button" href="mailto:@SenderEmail">
+          <div class="action">
+            <a class="action-link" href="mailto:@SenderEmail">
               Svar på henvendelse
             </a>
           </div>
 
-          <div class="divider"></div>
-
           <!-- Metadata -->
-          <div class="meta-strip">
+          <div class="email-meta">
             <strong>Tidspunkt:</strong> @ReceivedAt<br />
             <strong>Kilde:</strong> Kontaktformularen på dkef.dk
           </div>

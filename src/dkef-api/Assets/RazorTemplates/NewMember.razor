@@ -14,7 +14,7 @@
 
     <body>
         <div class="email-outer">
-            <div class="email-card">
+            <div class="email-content">
                 <!-- Header -->
                 <div class="email-header">
                     <p class="org-label">Elektroteknisk Forening</p>
@@ -34,34 +34,25 @@
                     </p>
 
                     <!-- Personal Information Section -->
-                    <div class="info-grid">
+                    <div class="info-list">
                         <!-- Name (required) -->
                         <div class="info-row">
-                            <div class="info-icon">👤</div>
-                            <div class="info-content">
-                                <p class="info-label">Navn</p>
-                                <p class="info-value">@Name</p>
-                            </div>
+                            <p class="info-label">Navn</p>
+                            <p class="info-value">@Name</p>
                         </div>
 
                         <!-- Email (required) -->
                         <div class="info-row">
-                            <div class="info-icon">✉️</div>
-                            <div class="info-content">
-                                <p class="info-label">E-mailadresse</p>
-                                <p class="info-value">@Email</p>
-                            </div>
+                            <p class="info-label">E-mailadresse</p>
+                            <p class="info-value">@Email</p>
                         </div>
 
                         <!-- Phone (optional) -->
                         @if (!string.IsNullOrWhiteSpace(Phone))
                         {
                             <div class="info-row">
-                                <div class="info-icon">📞</div>
-                                <div class="info-content">
-                                    <p class="info-label">Telefonnummer</p>
-                                    <p class="info-value">@Phone</p>
-                                </div>
+                                <p class="info-label">Telefonnummer</p>
+                                <p class="info-value">@Phone</p>
                             </div>
                         }
 
@@ -69,11 +60,8 @@
                         @if (!string.IsNullOrWhiteSpace(Title))
                         {
                             <div class="info-row">
-                                <div class="info-icon">💼</div>
-                                <div class="info-content">
-                                    <p class="info-label">Titel</p>
-                                    <p class="info-value">@Title</p>
-                                </div>
+                                <p class="info-label">Titel</p>
+                                <p class="info-value">@Title</p>
                             </div>
                         }
 
@@ -81,11 +69,8 @@
                         @if (!string.IsNullOrWhiteSpace(EmploymentStatus))
                         {
                             <div class="info-row">
-                                <div class="info-icon">👨‍💼</div>
-                                <div class="info-content">
-                                    <p class="info-label">Ansættelsesstatus</p>
-                                    <p class="info-value">@EmploymentStatus</p>
-                                </div>
+                                <p class="info-label">Ansættelsesstatus</p>
+                                <p class="info-value">@EmploymentStatus</p>
                             </div>
                         }
 
@@ -93,11 +78,8 @@
                         @if (PrimarySection != null)
                         {
                             <div class="info-row">
-                                <div class="info-icon">⭐</div>
-                                <div class="info-content">
-                                    <p class="info-label">Primær sektion</p>
-                                    <p class="info-value">@GetEnumMemberValue(PrimarySection.Value)</p>
-                                </div>
+                                <p class="info-label">Primær sektion</p>
+                                <p class="info-value">@GetEnumMemberValue(PrimarySection.Value)</p>
                             </div>
                         }
 
@@ -105,30 +87,21 @@
                         @if (SecondarySection.HasValue)
                         {
                             <div class="info-row">
-                                <div class="info-icon">✓</div>
-                                <div class="info-content">
-                                    <p class="info-label">Sekundær sektion</p>
-                                    <p class="info-value">@GetEnumMemberValue(SecondarySection.Value)</p>
-                                </div>
+                                <p class="info-label">Sekundær sektion</p>
+                                <p class="info-value">@GetEnumMemberValue(SecondarySection.Value)</p>
                             </div>
                         }
 
                         <!-- Magazine Delivery (required) -->
                         <div class="info-row">
-                            <div class="info-icon">📰</div>
-                            <div class="info-content">
-                                <p class="info-label">El-teknik levering</p>
-                                <p class="info-value">@MagazineDelivery</p>
-                            </div>
+                            <p class="info-label">El-teknik levering</p>
+                            <p class="info-value">@MagazineDelivery</p>
                         </div>
 
                         <!-- Subscription (required) -->
                         <div class="info-row">
-                            <div class="info-icon">🔔</div>
-                            <div class="info-content">
-                                <p class="info-label">Abonnement</p>
-                                <p class="info-value">@Subscription</p>
-                            </div>
+                            <p class="info-label">Abonnement</p>
+                            <p class="info-value">@Subscription</p>
                         </div>
                     </div>
 
@@ -137,39 +110,29 @@
                          !string.IsNullOrWhiteSpace(ZIP) ||
                          !string.IsNullOrWhiteSpace(City))
                     {
-                        <div class="divider"></div>
-                        <p class="section-title">📍 Adresseoplysninger</p>
-                        <div class="info-grid">
+                        <p class="section-title">Adresseoplysninger</p>
+                        <div class="info-list">
                             @if (!string.IsNullOrWhiteSpace(Address))
                             {
                                 <div class="info-row">
-                                    <div class="info-icon">🏠</div>
-                                    <div class="info-content">
-                                        <p class="info-label">Adresse</p>
-                                        <p class="info-value">@Address</p>
-                                    </div>
+                                    <p class="info-label">Adresse</p>
+                                    <p class="info-value">@Address</p>
                                 </div>
                             }
 
                             @if (!string.IsNullOrWhiteSpace(ZIP))
                             {
                                 <div class="info-row">
-                                    <div class="info-icon">📮</div>
-                                    <div class="info-content">
-                                        <p class="info-label">Postnummer</p>
-                                        <p class="info-value">@ZIP</p>
-                                    </div>
+                                    <p class="info-label">Postnummer</p>
+                                    <p class="info-value">@ZIP</p>
                                 </div>
                             }
 
                             @if (!string.IsNullOrWhiteSpace(City))
                             {
                                 <div class="info-row">
-                                    <div class="info-icon">🏙️</div>
-                                    <div class="info-content">
-                                        <p class="info-label">By</p>
-                                        <p class="info-value">@City</p>
-                                    </div>
+                                    <p class="info-label">By</p>
+                                    <p class="info-value">@City</p>
                                 </div>
                             }
                         </div>
@@ -184,92 +147,68 @@
                          !string.IsNullOrWhiteSpace(CVRNumber) ||
                          !string.IsNullOrWhiteSpace(EANNumber))
                     {
-                        <div class="divider"></div>
-                        <p class="section-title">🏢 Virksomhedsoplysninger</p>
-                        <div class="info-grid">
+                        <p class="section-title">Virksomhedsoplysninger</p>
+                        <div class="info-list">
                             @if (!string.IsNullOrWhiteSpace(CompanyName))
                             {
                                 <div class="info-row">
-                                    <div class="info-icon">🏭</div>
-                                    <div class="info-content">
-                                        <p class="info-label">Virksomhedsnavn</p>
-                                        <p class="info-value">@CompanyName</p>
-                                    </div>
+                                    <p class="info-label">Virksomhedsnavn</p>
+                                    <p class="info-value">@CompanyName</p>
                                 </div>
                             }
 
                             @if (!string.IsNullOrWhiteSpace(CompanyAddress))
                             {
                                 <div class="info-row">
-                                    <div class="info-icon">🏠</div>
-                                    <div class="info-content">
-                                        <p class="info-label">Virksomhedsadresse</p>
-                                        <p class="info-value">@CompanyAddress</p>
-                                    </div>
+                                    <p class="info-label">Virksomhedsadresse</p>
+                                    <p class="info-value">@CompanyAddress</p>
                                 </div>
                             }
 
                             @if (!string.IsNullOrWhiteSpace(CompanyZIP))
                             {
                                 <div class="info-row">
-                                    <div class="info-icon">📮</div>
-                                    <div class="info-content">
-                                        <p class="info-label">Postnummer (virksomhed)</p>
-                                        <p class="info-value">@CompanyZIP</p>
-                                    </div>
+                                    <p class="info-label">Postnummer (virksomhed)</p>
+                                    <p class="info-value">@CompanyZIP</p>
                                 </div>
                             }
 
                             @if (!string.IsNullOrWhiteSpace(CompanyCity))
                             {
                                 <div class="info-row">
-                                    <div class="info-icon">🏙️</div>
-                                    <div class="info-content">
-                                        <p class="info-label">By (virksomhed)</p>
-                                        <p class="info-value">@CompanyCity</p>
-                                    </div>
+                                    <p class="info-label">By (virksomhed)</p>
+                                    <p class="info-value">@CompanyCity</p>
                                 </div>
                             }
 
                             @if (!string.IsNullOrWhiteSpace(CompanyPhone))
                             {
                                 <div class="info-row">
-                                    <div class="info-icon">📞</div>
-                                    <div class="info-content">
-                                        <p class="info-label">Telefonnummer (virksomhed)</p>
-                                        <p class="info-value">@CompanyPhone</p>
-                                    </div>
+                                    <p class="info-label">Telefonnummer (virksomhed)</p>
+                                    <p class="info-value">@CompanyPhone</p>
                                 </div>
                             }
 
                             @if (!string.IsNullOrWhiteSpace(CVRNumber))
                             {
                                 <div class="info-row">
-                                    <div class="info-icon">🔢</div>
-                                    <div class="info-content">
-                                        <p class="info-label">CVR-nummer</p>
-                                        <p class="info-value">@CVRNumber</p>
-                                    </div>
+                                    <p class="info-label">CVR-nummer</p>
+                                    <p class="info-value">@CVRNumber</p>
                                 </div>
                             }
 
                             @if (!string.IsNullOrWhiteSpace(EANNumber))
                             {
                                 <div class="info-row">
-                                    <div class="info-icon">🔢</div>
-                                    <div class="info-content">
-                                        <p class="info-label">EAN-nummer</p>
-                                        <p class="info-value">@EANNumber</p>
-                                    </div>
+                                    <p class="info-label">EAN-nummer</p>
+                                    <p class="info-value">@EANNumber</p>
                                 </div>
                             }
                         </div>
                     }
 
-                    <div class="divider"></div>
-
                     <!-- Metadata -->
-                    <div class="meta-strip">
+                    <div class="email-meta">
                         <strong>Tidspunkt:</strong> @ReceivedAt<br />
                         <strong>Kilde:</strong> dkef.dk
                     </div>
